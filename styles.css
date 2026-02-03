@@ -1,1 +1,27 @@
 /*  your css code here. If applicable */
+/* Main Container */
+.testimonial-container {
+  background-color: #f5f5f5;
+  padding: 20px;
+}
+
+/* Individual Testimonial Box */
+.testimonial {
+  background-color: #ffffff;
+  padding: 15px;
+  border: 1px solid #dddddd;
+  margin-bottom: 15px;
+}
+
+/* Testimonial Text */
+.text {
+  margin: 0;
+  font-size: 16px;
+}
+
+/* Author Styling */
+.author {
+  text-align: right;
+  font-style: italic;
+  margin-top: 10px;
+}
